@@ -4,6 +4,6 @@
 
 Print the generated pdf file
 
-![](https://github.com/Al-YL/4education/blob/main/cons_ball/Skymap.pdf?raw=true)
+[generated sky map](https://github.com/Al-YL/4education/blob/main/cons_ball/Skymap.pdf)
 
 ![](https://github.com/Al-YL/4education/blob/main/cons_ball/Cons_ball_0.jpg?raw=true)
