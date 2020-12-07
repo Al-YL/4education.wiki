@@ -1,9 +1,11 @@
 # Constellation Ball
 
-`/cons_ball/constellation_ball.py`: create the sky map for Constellation Ball
+`/cons_ball/constellation_ball.py`: Create the Sky Map for Constellation Ball
 
-Print the generated pdf file
+The Generated PDF File: [Generated Sky Map](https://github.com/Al-YL/4education/blob/main/cons_ball/Skymap.pdf)
 
-[generated sky map](https://github.com/Al-YL/4education/blob/main/cons_ball/Skymap.pdf)
+1. Find a foam ball.
+2. Print the Generated Sky Map in a fixed-width equal to the circumference of the great circle of the foam ball.
+3. Cut out the main body (ignore the exceeding parts of the constellation Lines).
 
 ![](https://github.com/Al-YL/4education/blob/main/cons_ball/Cons_ball_0.jpg?raw=true)
